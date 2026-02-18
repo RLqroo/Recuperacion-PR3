@@ -1,0 +1,22 @@
+/* Asegura que todas las imágenes del catálogo tengan el mismo tamaño */
+.img-product {
+    height: 250px;
+    object-fit: cover; /* Recorta la imagen para llenar el espacio sin deformarse */
+    border-bottom: 2px solid var(--secundario);
+}
+
+/* Efecto visual para las imágenes */
+.card-img-top {
+    transition: filter 0.3s ease;
+}
+
+.card:hover .card-img-top {
+    filter: brightness(0.9);
+}
+
+/* Estilo para la tabla de precios requerido [cite: 25] */
+.table {
+    border: 1px solid var(--primario);
+    border-radius: 10px;
+    overflow: hidden;
+}

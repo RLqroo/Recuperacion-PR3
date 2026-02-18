@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dulce Encanto | Repostería Fina</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+
+    <style>
+        /* PERSONALIZACIÓN CON CSS PROPIO [cite: 23, 25] */
+        :root {
+            --primario: #d4a373; /* Tono canela/repostería */
+            --secundario: #faedcd;
+            --oscuro: #5d4037; /* Color chocolate */
+            --fondo: #fefae0;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--fondo);
+            color: var(--oscuro);
+        }
+
+        h1, h2, h3, .navbar-brand {
+            font-family: 'Playfair Display', serif;
+            font-weight: bold;
+        }
+
+        /* Estilo de la Navegación */
+        .navbar {
+            background-color: var(--oscuro) !important;
+        }
+        .navbar-brand { color: #fff !important; }
+
+        /* Hero Section */
+        .hero-section {
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), 
+                        url('SC4.jpeg'); /* Usando tu imagen como fondo */
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 100px 0;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        /* Imágenes del Catálogo  */
+        .img-producto {
+            height: 250px;
+            object-fit: cover;
+            border-bottom: 3px solid var(--primario);
+        }
+
+        .card {
+            border: none;
+            transition: transform 0.3s;
+        }
+        .card:hover { transform: translateY(-10px); }
+
+        /* Botones personalizados [cite: 23] */
+        .btn-custom {
+            background-color: var(--primario);
+            color: white;
+            border: none;
+        }
+        .btn-custom:hover {
+            background-color: var(--oscuro);
+            color: white;
+        }
+
+        /* Estilo de Tablas [cite: 20, 25] */
+        .table-custom {
+            background-color: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        .thead-dark { background-color: var(--oscuro); color: white; }
+
+        footer { background-color: var(--oscuro); color: white; padding: 20px 0; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <span class="navbar-brand">DULCE ENCANTO</span>
+        </div>
+    </nav>
+
+    <header class="hero-section text-center">
+        <div class="container">
+            <h1 class="display-3">Repostería Fina bajo Pedido</h1>
+            <p class="lead">Pasteles personalizados para tus momentos más especiales. [cite: 8]</p>
+        </div>
+    </header>
+
+    <section class="container my-5">
+        <h2 class="text-center mb-5">Nuestras Creaciones</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100 shadow">
+                    <img src="IMG/SC1.jpg" class="card-img-top img-producto" alt="Pastel 1">
+                    <div class="card-body text-center">
+                        <h5>Pastel de Bodas Real</h5>
+                        <p class="small text-muted">Vainilla francesa con frutos rojos. [cite: 15]</p>
+                        <button class="btn btn-custom w-100" onclick="setProducto('Pastel de Bodas Real')">Seleccionar</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 shadow">
+                    <img src="IMG/SC2.jpg" class="card-img-top img-producto" alt="Pastel 2">
+                    <div class="card-body text-center">
+                        <h5>Tentación de Chocolate</h5>
+                        <p class="small text-muted">Chocolate 70% cacao y ganache. [cite: 15]</p>
+                        <button class="btn btn-custom w-100" onclick="setProducto('Tentación de Chocolate')">Seleccionar</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 shadow">
+                    <img src="IMG/SC3.jpg" class="card-img-top img-producto" alt="Pastel 3">
+                    <div class="card-body text-center">
+                        <h5>Delicia de Cumpleaños</h5>
+                        <p class="small text-muted">Confeti y betún de mantequilla cremoso. [cite: 15]</p>
+                        <button class="btn btn-custom w-100" onclick="setProducto('Delicia de Cumpleaños')">Seleccionar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container my-5">
+        <h2 class="text-center mb-4">Lista de Precios Base</h2>
+        <div class="table-responsive table-custom">
+            <table class="table table-hover mb-0">
+                <thead class="thead-dark">
+                    <tr>
+                        <th>Producto</th>
+                        <th>Porciones</th>
+                        <th>Precio (MXN)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Pastel Especial Eventos</td><td>25 - 30</td><td>$850.00</td></tr>
+                    <tr><td>Tarta de Repostería Fina</td><td>10 - 12</td><td>$420.00</td></tr>
+                    <tr><td>Cupcakes Personalizados (Docena)</td><td>12</td><td>$350.00</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section class="container my-5 pb-5">
+        <div class="row justify-content-center">
+            <div class="col-md-6 bg-white p-4 rounded shadow">
+                <h3 class="text-center mb-4">Registro de Pedido</h3>
+                <form id="formPedido">
+                    <div class="mb-3">
+                        <label class="form-label">Nombre del Cliente</label>
+                        <input type="text" class="form-control" id="nombre" placeholder="Tu nombre completo" required>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Teléfono de Contacto</label>
+                        <input type="tel" class="form-control" id="telefono" placeholder="Ej: 9981234567" required>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Producto Seleccionado</label>
+                        <input type="text" class="form-control" id="producto" readonly required>
+                    </div>
+                    <button type="submit" class="btn btn-custom w-100 py-2">Confirmar Intención de Compra</button>
+                </form>
+                <div id="mensaje" class="mt-3 alert alert-success d-none text-center">
+                    ¡Pedido registrado! Nos comunicaremos pronto.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="text-center">
+        <div class="container">
+            <p class="mb-0">© 2026 Dulce Encanto - Universidad Politécnica de Quintana Roo </p>
+            <small>Formando Triunfadores [cite: 3]</small>
+        </div>
+    </footer>
+
+    <script>
+        // Función para asignar el producto al formulario [cite: 16]
+        function setProducto(nombre) {
+            document.getElementById('producto').value = nombre;
+            // Scroll suave hacia el formulario
+            window.scrollTo({
+                top: document.getElementById('formPedido').offsetTop - 100,
+                behavior: 'smooth'
+            });
+        }
+
+        // Validación del Formulario
+        document.getElementById('formPedido').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const nombre = document.getElementById('nombre').value;
+            const tel = document.getElementById('telefono').value;
+            const producto = document.getElementById('producto').value;
+
+            // Validación de teléfono: 10 dígitos numéricos [cite: 26]
+            const telRegex = /^[0-9]{10}$/;
+
+            if (!telRegex.test(tel)) {
+                alert("Por favor, ingresa un número de teléfono válido a 10 dígitos.");
+            } else {
+                document.getElementById('mensaje').classList.remove('d-none');
+                this.reset();
+                setTimeout(() => {
+                    document.getElementById('mensaje').classList.add('d-none');
+                }, 4000);
+            }
+        });
+    </script>
+</body>
+</html>
